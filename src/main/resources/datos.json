@@ -1,0 +1,142 @@
+[
+  {
+    "nombreProducto": "Teclado Mecánico RGB",
+    "descripcion": "Switches marrones, diseño TKL.",
+    "precio": 85.99,
+    "cantidad": 50,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Monitor Curvo 27 pulgadas",
+    "descripcion": "144Hz, 1ms respuesta, QHD.",
+    "precio": 349.99,
+    "cantidad": 25,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Ratón Inalámbrico Gaming",
+    "descripcion": "Ultra ligero, 16000 DPI.",
+    "precio": 55.50,
+    "cantidad": 120,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Webcam Full HD 1080p",
+    "descripcion": "Micrófono integrado con cancelación de ruido.",
+    "precio": 35.00,
+    "cantidad": 200,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Disco Duro SSD 1TB",
+    "descripcion": "Velocidad de lectura/escritura de 550MB/s.",
+    "precio": 99.99,
+    "cantidad": 80,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Tarjeta Gráfica RTX 4070",
+    "descripcion": "12GB GDDR6X, refrigeración de doble ventilador.",
+    "precio": 620.00,
+    "cantidad": 15,
+    "estadoProducto": "NO_DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Procesador AMD Ryzen 7",
+    "descripcion": "8 núcleos, 16 hilos, ideal para multitarea.",
+    "precio": 310.50,
+    "cantidad": 40,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Memoria RAM DDR4 16GB",
+    "descripcion": "Kit 2x8GB a 3200MHz.",
+    "precio": 65.00,
+    "cantidad": 150,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Fuente de Poder 750W",
+    "descripcion": "Certificación 80+ Gold, modular.",
+    "precio": 115.00,
+    "cantidad": 60,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Caja de PC Mid-Tower",
+    "descripcion": "Panel lateral de vidrio templado.",
+    "precio": 75.90,
+    "cantidad": 30,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Auriculares Diadema Gaming",
+    "descripcion": "Sonido envolvente 7.1, micrófono retráctil.",
+    "precio": 70.00,
+    "cantidad": 90,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Silla Ergonómica Pro",
+    "descripcion": "Soporte lumbar ajustable, malla transpirable.",
+    "precio": 189.99,
+    "cantidad": 20,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Router Wi-Fi 6 AX1800",
+    "descripcion": "Doble banda, alta velocidad.",
+    "precio": 79.99,
+    "cantidad": 110,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Impresora Multifunción Láser",
+    "descripcion": "Imprime, copia y escanea. Color.",
+    "precio": 240.00,
+    "cantidad": 10,
+    "estadoProducto": "NO_DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Tableta Gráfica Profesional",
+    "descripcion": "Área de trabajo grande, 8192 niveles de presión.",
+    "precio": 135.50,
+    "cantidad": 45,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Cargador Portátil 20000mAh",
+    "descripcion": "Carga rápida Power Delivery 3.0.",
+    "precio": 45.99,
+    "cantidad": 300,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Altavoces de Escritorio 2.1",
+    "descripcion": "Potencia de 60W RMS, subwoofer dedicado.",
+    "precio": 105.00,
+    "cantidad": 70,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Licencia Windows 11 Pro",
+    "descripcion": "Clave digital para un PC.",
+    "precio": 199.00,
+    "cantidad": 500,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Kit de Limpieza de Pantallas",
+    "descripcion": "Incluye paño de microfibra y líquido antiestático.",
+    "precio": 12.50,
+    "cantidad": 400,
+    "estadoProducto": "DISPONIBLE"
+  },
+  {
+    "nombreProducto": "Controlador de Juego USB",
+    "descripcion": "Diseño ergonómico, compatible con PC y consolas.",
+    "precio": 30.00,
+    "cantidad": 180,
+    "estadoProducto": "DISPONIBLE"
+  }
+]
