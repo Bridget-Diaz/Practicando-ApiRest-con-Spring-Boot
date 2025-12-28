@@ -42,17 +42,15 @@ public class CategoriaController {
         }
     }
 
-    @PutMapping("{idCategoria}")
-    public ResponseEntity<CategoriaDTO> actualizarCategoria(@PathVariable Long idCategoria, @RequestBody CategoriaDTO categoriaDTO){
+    @PutMapping("/{idCategoria}")
+    public ResponseEntity<?> actualizarCategoria(
+            @PathVariable Long idCategoria,
+            @Valid @RequestBody CategoriaDTO categoriaDTO) {
         try {
             CategoriaDTO categoriaActualizada = categoriaService.actualizarCategoria(idCategoria, categoriaDTO);
-            if (categoriaActualizada != null) {
-                return new ResponseEntity<>(categoriaActualizada, HttpStatus.OK);
-            } else {
-                throw new ResourceNotFoundException("Categoria no encontrada para actualizar");
-            }
-        }catch (Exception exception) {
-            return new ResponseEntity<>(HttpStatus.NOT_FOUND);
+            return new ResponseEntity<>(categoriaActualizada, HttpStatus.OK);
+        } catch (ResourceNotFoundException exception) {
+            return new ResponseEntity<>(exception.getMessage(), HttpStatus.NOT_FOUND);
         }
     }
 

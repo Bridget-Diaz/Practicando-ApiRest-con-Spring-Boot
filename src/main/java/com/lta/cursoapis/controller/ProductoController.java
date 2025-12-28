@@ -112,7 +112,7 @@ public class ProductoController {
     }
 
     //Obtener todos los productos por categoria
-    @GetMapping("/categoria/{idcategoria}")
+    @GetMapping("/categoria/{categoriaId}")
     public ResponseEntity<?> obtenerProductosPorCategoria(@PathVariable Long categoriaId){
         //1.Validar si la categoria existe
         boolean categoriaExiste = categoriaRpository.existsById(categoriaId);
