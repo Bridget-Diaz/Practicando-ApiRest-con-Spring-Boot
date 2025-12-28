@@ -31,11 +31,6 @@ public class ProductoController {
         return ResponseEntity.status(HttpStatus.CREATED).body(nuevosProductos);
     }
 
-    /*@PostMapping("registrar")
-    public ResponseEntity<?> registrarProducto(@RequestBody Producto producto) {
-        Producto nuevoProducto = productoService.registrarProducto(producto);
-        return ResponseEntity.status(HttpStatus.CREATED).body(nuevoProducto);
-    }*/
     @PostMapping("registrar/{categoriaId}")
     public ResponseEntity<?> registrarProducto(
             @PathVariable Long categoriaId,
@@ -67,23 +62,6 @@ public class ProductoController {
                 : ResponseEntity.status(HttpStatus.NOT_FOUND).body("Producto no encontrado");
     }
 
-    /*@PutMapping("/actualizar/{idProducto}")
-    public ResponseEntity<?> actualizarProducto(@PathVariable Long idProducto, @RequestBody Producto producto){
-        try{
-            Producto productoActualizado = new Producto();
-            productoActualizado.setIdProducto(idProducto);
-            productoActualizado.setNombreProducto(producto.getNombreProducto());
-            productoActualizado.setDescripcion(producto.getDescripcion());
-            productoActualizado.setPrecio(producto.getPrecio());
-            productoActualizado.setCantidad(producto.getCantidad());
-            productoActualizado.setEstadoProducto(producto.getEstadoProducto());
-
-            Producto productoBBDD = productoService.actualizarProducto(idProducto, productoActualizado);
-            return ResponseEntity.ok(productoActualizado);
-        }catch (Exception exception){
-           return ResponseEntity.status(HttpStatus.NOT_FOUND).body(exception.getMessage());
-        }
-    }*/
     @PutMapping("/actualizar/{idProducto}")
     public ResponseEntity<?> actualizarProducto(
             @PathVariable Long idProducto,
@@ -134,7 +112,7 @@ public class ProductoController {
     }
 
     //Obtener todos los productos por categoria
-    @GetMapping("/categoria/{idcategoria}")
+    @GetMapping("/categoria/{categoriaId}")
     public ResponseEntity<?> obtenerProductosPorCategoria(@PathVariable Long categoriaId){
         //1.Validar si la categoria existe
         boolean categoriaExiste = categoriaRpository.existsById(categoriaId);
